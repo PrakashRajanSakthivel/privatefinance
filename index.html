@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Private Finance — Privacy Policy</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    max-width: 720px; margin: 0 auto; padding: 32px 20px 64px;
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    color: #1a1a1a; background: #ffffff;
+  }
+  h1 { font-size: 1.7rem; margin-bottom: 4px; }
+  h2 { font-size: 1.2rem; margin-top: 32px; border-top: 1px solid #e2e2e2; padding-top: 24px; }
+  .updated { color: #666; font-size: 0.9rem; margin-top: 0; }
+  ul { padding-left: 22px; }
+  li { margin: 6px 0; }
+  a { color: #1b5e20; }
+  code { background: rgba(127,127,127,.15); padding: 1px 5px; border-radius: 4px; font-size: .9em; }
+  @media (prefers-color-scheme: dark) {
+    body { color: #e6e6e6; background: #101410; }
+    h2 { border-top-color: #2a332a; }
+    .updated { color: #9aa79a; }
+    a { color: #7bd88f; }
+  }
+</style>
+</head>
+<body>
+<h1>Privacy Policy — Private Finance</h1>
+<p class="updated">Last updated: 7 July 2026</p>
+
+<p>Private Finance ("the app") is a personal-finance tracker that runs entirely on your device. This policy explains exactly what the app does and does not do with your information. It is deliberately short because the app is designed so that there is very little to say.</p>
+
+<h2>The short version</h2>
+<ul>
+  <li>The app has <strong>no internet permission</strong>. It cannot send your data anywhere, because it has no ability to make a network connection at all.</li>
+  <li>There are <strong>no accounts, no sign-in, and no servers</strong>. We — the developer — never receive any of your data, and could not access it even if asked to.</li>
+  <li>All your financial data stays in an <strong>encrypted database on your phone</strong> and never leaves it unless <em>you</em> deliberately export a backup file yourself.</li>
+</ul>
+
+<h2>What data the app handles (all on-device)</h2>
+<p>To help you track spending, the app reads and stores, <strong>only on your device</strong>:</p>
+<ul>
+  <li><strong>Bank and payment transaction details</strong> parsed from bank messages — amounts, merchant names, dates, and the account/card reference in the message.</li>
+  <li><strong>Categories and rules</strong> you create to organise those transactions.</li>
+  <li><strong>App settings</strong> such as your lock preference.</li>
+</ul>
+<p>This information is stored in a database that is <strong>encrypted</strong> with a key held in your device's hardware-backed keystore. Access to the app is protected by your device <strong>biometric or PIN</strong> lock.</p>
+
+<h2>How the app captures transactions</h2>
+<ol>
+  <li><strong>New messages — notification access.</strong> With your explicit permission, the app uses Android's <em>Notification Access</em> to read incoming <strong>bank transaction notifications</strong> as they arrive, so it can record the transaction automatically. It looks only for financial-alert notifications, extracts the transaction details locally, and stores them in the on-device database. This content is <strong>never transmitted off the device</strong>. You can revoke Notification Access at any time in Android Settings, and you can turn this off inside the app.</li>
+  <li><strong>Past messages — manual file import.</strong> The app does <strong>not</strong> request the <code>READ_SMS</code> permission and never reads your SMS inbox. To import older messages, you export them yourself using a separate backup app of your choice and then select that file inside Private Finance. The file is read locally and is never uploaded.</li>
+</ol>
+
+<h2>Data sharing</h2>
+<p><strong>None.</strong> The app does not share, sell, or transmit your data to us or to any third party. There is no analytics, no advertising, and no tracking of any kind.</p>
+
+<h2>Backups you create</h2>
+<p>If you use the in-app <strong>Backup</strong> feature, the app writes an <strong>encrypted file</strong> (protected by a passphrase you choose) to a location you pick. That file is under your control. If you lose the passphrase, the backup cannot be recovered — by you or by us. Restoring a backup replaces the data currently in the app.</p>
+
+<h2>Permissions the app requests, and why</h2>
+<ul>
+  <li><strong>Biometric / device lock</strong> — to protect access to the app.</li>
+  <li><strong>Notification access</strong> (optional) — to record incoming bank transaction alerts locally, as described above.</li>
+  <li><strong>Post notifications</strong> — to show the app's own notifications.</li>
+  <li><strong>Ignore battery optimizations</strong> (optional) — so message capture keeps working reliably in the background.</li>
+</ul>
+
+<h2>Data retention and deletion</h2>
+<p>Your data lives only on your device. You can delete individual transactions in the app, replace everything by restoring a backup, or remove all app data by <strong>uninstalling the app</strong> (or clearing its storage in Android Settings). Because we hold none of your data, there is nothing for you to request from us.</p>
+
+<h2>Children</h2>
+<p>The app is not directed at children and collects no data from anyone.</p>
+
+<h2>Changes to this policy</h2>
+<p>If this policy changes, the updated version will be published at this address with a new "Last updated" date.</p>
+
+<h2>Contact</h2>
+<p>Questions about this policy: <a href="mailto:alltrialthings@gmail.com">alltrialthings@gmail.com</a></p>
+</body>
+</html>
